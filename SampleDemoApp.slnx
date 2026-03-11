@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="frontend/frontend.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="SampleDemoApp.AppHost/SampleDemoApp.AppHost.csproj" />
+  <Project Path="SampleDemoApp.Server/SampleDemoApp.Server.csproj" />
+</Solution>
